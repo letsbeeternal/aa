@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Project-specific additions */
+:root{--primary:#2e3f77;--accent:#f6c85f}
+.tile{@apply bg-white rounded-lg border p-5 shadow-md}
+.btn-link{@apply inline-block mt-2 px-4 py-2 rounded-md bg-[var(--primary)] text-white font-semibold}

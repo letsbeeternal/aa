@@ -1,0 +1,48 @@
+
+/* Prebuilt styles — tailored for this project. For a smaller production CSS, run the Tailwind build in README. */
+:root{--primary:#2e3f77;--accent:#f6c85f;--maxw:1150px}
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,Arial,sans-serif;margin:0;background:#fff;color:var(--primary);-webkit-font-smoothing:antialiased}
+main{max-width:var(--maxw);margin:0 auto;padding:2.25rem 1rem}
+
+/* helpers (small subset inspired by Tailwind used here) */
+.grid{display:grid}
+.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}
+@media(min-width:768px){.md\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.max-w-\[1150px\]{max-width:1150px}
+.mx-auto{margin-left:auto;margin-right:auto}
+.px-6{padding-left:1.5rem;padding-right:1.5rem}
+.py-8{padding-top:2rem;padding-bottom:2rem}
+.mb-12{margin-bottom:3rem}
+
+/* Tiles */
+.tile{background:#fff;border-radius:14px;border:1px solid rgba(46,63,119,0.08);padding:1.25rem;box-shadow:0 6px 24px rgba(46,63,119,0.06);transition:transform .28s cubic-bezier(.2,.9,.2,1),box-shadow .28s ease,opacity .3s ease}
+.tile:hover{transform:translateY(-8px) scale(1.02);box-shadow:0 20px 50px rgba(46,63,119,0.12)}
+
+/* Display and muted */
+.display{font-family:'Bodoni Moda',serif;font-size:clamp(28px,6vw,56px);line-height:1.02;margin:0}
+.muted{color:#52637a;margin:0}
+
+/* Icon */
+.ico{width:56px;height:56px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(180deg, rgba(46,63,119,0.12), rgba(246,200,95,0.06));transition:transform .22s ease;color:var(--primary)}
+.ico:hover{transform:rotate(-8deg) scale(1.06)}
+
+/* Buttons */
+.btn-link{display:inline-block;margin-top:.9rem;padding:.55rem 1rem;border-radius:10px;background:var(--primary);color:#fff;font-weight:600;text-decoration:none}
+
+/* grids used in layout */
+.tile-grid{display:grid;grid-template-columns:repeat(1,minmax(0,1fr));gap:1rem}
+@media(min-width:640px){.tile-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(min-width:1024px){.tile-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem}}
+
+.values{display:grid;grid-template-columns:repeat(1,minmax(0,1fr));gap:1rem;margin-top:0.5rem}
+@media(min-width:768px){.values{grid-template-columns:repeat(3,minmax(0,1fr));}}
+
+.portfolio-grid{display:grid;grid-template-columns:repeat(1,minmax(0,1fr));gap:1rem}
+@media(min-width:640px){.portfolio-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(min-width:1024px){.portfolio-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem}}
+
+.tile img{width:100%;display:block;border-radius:8px}
+.portfolio-grid .tile img{height:200px;object-fit:cover}
+
+.meta{font-size:.92rem;color:#718096}

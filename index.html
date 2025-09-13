@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Be Eternal — Tile Studio</title>
+  <meta name="description" content="Be Eternal — Creative digital agency: SEO, Content, Social, Landing Pages & Ads." />
+  <meta name="theme-color" content="#2e3f77" />
+
+  <!-- Fonts preload -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;700&family=Inter:wght@300;400;600;700&display=swap" as="style" onload="this.rel='stylesheet'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet"></noscript>
+
+  <!-- NOTE: For quick deploy we include Tailwind CDN. For production, run the build described in README to generate a production CSS and remove the CDN. -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { colors: { primary: '#2e3f77', accent: '#f6c85f' }, fontFamily:{ serif:['Bodoni Moda','serif'], sans:['Inter','system-ui','sans-serif'] } } } };
+  </script>
+
+  <!-- OG -->
+  <meta property="og:title" content="Be Eternal — Tile Studio" />
+  <meta property="og:description" content="Be Eternal — Creative digital agency: SEO, Content, Social, Landing Pages & Ads." />
+
+  <!-- Local (prebuilt) stylesheet - will work without Tailwind build but recommended to replace with built CSS for production -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<main id="main-content" class="max-w-[1150px] mx-auto px-6 py-8">
+
+  <!-- HERO -->
+  <section class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start mb-12" aria-label="Hero">
+    <div>
+      <div class="tile">
+        <div class="flex items-start gap-4">
+          <img src="assets/BE-LOGO.png" alt="Be Eternal logo" class="w-20 h-20 rounded-md shadow" loading="lazy" width="80" height="80">
+          <div>
+            <h1 class="display">Be Eternal</h1>
+            <p class="mt-2 muted">Grow. Influence. Last.</p>
+          </div>
+        </div>
+        <p class="mt-6">Tile-driven digital experiences — bold visuals, crafted content, and conversion-first engineering.</p>
+        <div class="mt-6 flex gap-3">
+          <a class="btn-link" href="/start">Start a Project</a>
+          <a class="btn-link" href="#portfolio">See Portfolio</a>
+        </div>
+      </div>
+    </div>
+    <!-- Service highlights -->
+    <div class="tile-grid">
+      <article class="tile" data-link="/services/seo" tabindex="0" role="link">
+        <div class="flex items-start gap-4">
+          <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor"><path d="M21 10h-6l2-2"/><path d="M3 21h18"/><path d="M7 7h10v10"/></svg></div>
+          <div>
+            <h3 class="font-semibold">SEO</h3>
+            <p class="text-sm muted mt-2">On-page · Off-page · Technical · Geo &amp; AEO</p>
+            <a class="btn-link" href="/services/seo">Learn More</a>
+          </div>
+        </div>
+      </article>
+      <article class="tile" data-link="/services/content-development" tabindex="0" role="link">
+        <div class="flex items-start gap-4">
+          <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor"><path d="M7 10h10M7 6h10M7 14h5"/></svg></div>
+          <div>
+            <h3 class="font-semibold">Content Development</h3>
+            <p class="text-sm muted mt-2">Strategy · Writing · Marketing</p>
+            <a class="btn-link" href="/services/content-development">Learn More</a>
+          </div>
+        </div>
+      </article>
+      <article class="tile" data-link="/services/social-media" tabindex="0" role="link">
+        <div class="flex items-start gap-4">
+          <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" stroke="currentColor"><circle cx="12" cy="12" r="10"/></svg></div>
+          <div>
+            <h3 class="font-semibold">Social Media & Ads</h3>
+            <p class="text-sm muted mt-2">Campaigns · Meta Ads · Google Ads</p>
+            <a class="btn-link" href="/services/social-media">Learn More</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="mb-12">
+    <h2 class="text-2xl font-semibold mb-4">Services — Full List</h2>
+    <div class="tile-grid">
+      <article class="tile" data-link="/services/seo" tabindex="0" role="link">
+        <h3 class="font-semibold">SEO</h3>
+        <p class="text-sm muted mt-2">On-page · Off-page · Technical · Emerging SEOs · Geo &amp; AEO</p>
+        <a class="btn-link" href="/services/seo">Learn More</a>
+      </article>
+      <article class="tile" data-link="/services/content-development" tabindex="0" role="link">
+        <h3 class="font-semibold">Content Development</h3>
+        <p class="text-sm muted mt-2">Strategy · Creative Content · Content Writing (blogs, e-books, email, AI bulk) · Content Marketing · LinkedIn</p>
+        <a class="btn-link" href="/services/content-development">Learn More</a>
+      </article>
+      <article class="tile" data-link="/services/social-media" tabindex="0" role="link">
+        <h3 class="font-semibold">Social Media Marketing</h3>
+        <p class="text-sm muted mt-2">Social campaigns · Graphics & design · Meta Ads</p>
+        <a class="btn-link" href="/services/social-media">Learn More</a>
+      </article>
+      <article class="tile" data-link="/services/gift-webpages" tabindex="0" role="link">
+        <h3 class="font-semibold">Gift Webpages</h3>
+        <p class="text-sm muted mt-2">Digital gifting & microsites — shareable experiences.</p>
+        <a class="btn-link" href="/services/gift-webpages">Learn More</a>
+      </article>
+      <article class="tile" data-link="/services/landing-pages" tabindex="0" role="link">
+        <h3 class="font-semibold">Landing Pages</h3>
+        <p class="text-sm muted mt-2">High-converting, accessible landing pages and templates.</p>
+        <a class="btn-link" href="/services/landing-pages">Learn More</a>
+      </article>
+      <article class="tile" data-link="/services/google-ads" tabindex="0" role="link">
+        <h3 class="font-semibold">Google Ads</h3>
+        <p class="text-sm muted mt-2">Search & Display campaigns with ROAS focus.</p>
+        <a class="btn-link" href="/services/google-ads">Learn More</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- Brand values -->
+  <section id="values" class="mb-10">
+    <h2 class="text-2xl font-semibold mb-4">Our Values</h2>
+    <div class="values">
+      <div class="tile"><h3 class="font-semibold">Relentless Quality</h3><p class="mt-2 muted">We ship work that lasts — every project gets a quality-first checklist.</p></div>
+      <div class="tile"><h3 class="font-semibold">Data-Informed Creativity</h3><p class="mt-2 muted">Creative ideas guided by data and measurable outcomes.</p></div>
+      <div class="tile"><h3 class="font-semibold">Sustainable Systems</h3><p class="mt-2 muted">We build repeatable processes — templates, content ops and automation.</p></div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio" class="mb-12">
+    <h2 class="text-2xl font-semibold mb-4">Portfolio</h2>
+    <div class="portfolio-grid">
+      <article class="tile" data-link="/work/project-1" tabindex="0" role="link">
+        <img src="https://images.unsplash.com/photo-1506719040631-7a9b896b9f5b?auto=format&fit=crop&w=1200&q=60" alt="Project 1 screenshot" loading="lazy">
+        <h4 class="mt-3 font-semibold">Project Title One</h4>
+        <p class="meta">Landing page + SEO for SaaS</p>
+        <a class="btn-link" href="/work/project-1">View Case</a>
+      </article>
+      <article class="tile" data-link="/work/project-2" tabindex="0" role="link">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=60" alt="Project 2 screenshot" loading="lazy">
+        <h4 class="mt-3 font-semibold">Project Title Two</h4>
+        <p class="meta">Content system & e-book series</p>
+        <a class="btn-link" href="/work/project-2">View Case</a>
+      </article>
+      <article class="tile" data-link="/work/project-3" tabindex="0" role="link">
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=60" alt="Project 3 screenshot" loading="lazy">
+        <h4 class="mt-3 font-semibold">Project Title Three</h4>
+        <p class="meta">Social campaign & creative assets</p>
+        <a class="btn-link" href="/work/project-3">View Case</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="mb-12">
+    <div class="tile">
+      <h3 class="font-semibold mb-2">About Be Eternal</h3>
+      <p class="muted">Remote-first studio combining creative design, content systems, and frontend engineering. We focus on long-term outcomes, disciplined processes and beautiful execution.</p>
+    </div>
+  </section>
+</main>
+
+<!-- Local JS (fixed path) -->
+<script src="js/app.js"></script>
+</body>
+</html>
